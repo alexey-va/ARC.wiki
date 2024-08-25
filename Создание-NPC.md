@@ -109,3 +109,8 @@
 ## Заключение
 
 Этот гайд охватывает основные функции Citizens2 для создания и настройки NPC. Используйте его как отправную точку для создания уникальных и интерактивных NPC на вашем сервере Minecraft. Подробную информацию и дополнительные возможности можно найти в [документации Citizens2](https://wiki.citizensnpcs.co/).
+![image](https://github.com/user-attachments/assets/924fe066-1718-4577-8555-62d551617881)
+![image](https://github.com/user-attachments/assets/f2cd62a4-4131-422f-980e-d3125ab02c21)
+![image](https://github.com/user-attachments/assets/d225ab31-acb8-4ba1-8832-373777aee2bc)
+
+
